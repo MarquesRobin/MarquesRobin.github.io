@@ -27,6 +27,8 @@ tags:
 
 - Réglages du portfolio à la demande de Robin : texte de la feuille à 16 px (au lieu de 17), paragraphes justifiés avec césure (exception à l'ancienne règle « jamais justifié », notée dans `CLAUDE.md`), technologies centrées (sans points médians sur téléphone). Vérifié à 1280 px et 412 px (Pixel 7). Non commité.
 
+- Nouvel onglet **Créations** (`creations.html`, pour dessins, créations, sculptures), en construction, ajouté au menu des six pages et à l'accueil (5 blocs : 3 + 2 sur grand écran, 2 colonnes avec le dernier pleine largeur, 1 colonne sur téléphone). Les six onglets tiennent sur une ligne à 412 px. Non commité.
+
 **Prochaine fois**
 - Activer GitHub Pages, puis vérifier que `https://marquesrobin.github.io` répond.
 - Décider du mail ; commiter la fiche « Ruche intelligente » corrigée.

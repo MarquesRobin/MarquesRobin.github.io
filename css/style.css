@@ -224,8 +224,17 @@ nav a:hover { text-decoration: underline; }
   gap: 1.5rem;
   margin: 2.5rem 0 0;
 }
-@media (min-width: 36rem) { .rubriques { grid-template-columns: repeat(2, 1fr); } }   /* 2 x 2 */
-@media (min-width: 68rem) { .rubriques { grid-template-columns: repeat(4, 1fr); } }   /* 4 en ligne */
+/* cinq blocs : 2 colonnes avec le dernier sur toute la largeur, puis 3 + 2 sur grand écran (grille à 6 colonnes), sans case vide */
+@media (min-width: 36rem) {
+  .rubriques { grid-template-columns: repeat(2, 1fr); }
+  .rubrique:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 68rem) {
+  .rubriques { grid-template-columns: repeat(6, 1fr); }
+  .rubrique { grid-column: span 2; }
+  .rubrique:nth-child(n+4),
+  .rubrique:last-child:nth-child(odd) { grid-column: span 3; }
+}
 .rubrique {
   display: block;
   background: var(--creme);
@@ -351,6 +360,7 @@ footer {
 @media (max-width: 36rem) {
   .site { padding: 0 1.1rem 1.5rem; }
   .site > .entete { padding-top: 2rem; }
+  .onglets ul { gap: 0 1.1rem; }   /* les six onglets tiennent sur une ligne à 412 px */
   .feuille { margin: 1.5rem 0 1rem; padding: 1.75rem 1.1rem 1.5rem; }
   /* technologies centrées sur plusieurs lignes : espaces plutôt que points médians, pour ne pas commencer une ligne par un point */
   .feuille .techno { gap: 0.15rem 1.2rem; }
