@@ -43,7 +43,7 @@ body {
   line-height: 1.5;
   color: var(--encre);
   background: #fff;
-  text-align: left;               /* jamais justifié */
+  text-align: left;               /* à gauche partout, sauf les blocs de texte de la feuille du portfolio */
   font-synthesis: none;           /* pas de gras ou d'italique inventés : seules Light et Semibold existent */
 }
 
@@ -83,9 +83,17 @@ strong, b { font-weight: 600; }
   margin: 2.5rem auto 1rem;
   padding: 2.5rem 2rem 2rem;
   background: #fff;
-  border: 1px solid var(--encre);
   box-shadow: 0 0.35rem 1.4rem var(--ombre);
+  font-size: 1rem;                  /* texte un peu plus petit dans la feuille (16 px au lieu de 17) */
 }
+/* blocs de texte justifiés dans la feuille seulement (le reste du site reste aligné à gauche), avec césure pour éviter les trous */
+.feuille .projet p:not(.meta),
+.feuille .encadre p {
+  text-align: justify;
+  hyphens: auto;
+}
+/* technologies utilisées : centrées */
+.feuille .techno { justify-content: center; }
 
 p { margin: 0 0 0.9rem; }
 
@@ -344,6 +352,9 @@ footer {
   .site { padding: 0 1.1rem 1.5rem; }
   .site > .entete { padding-top: 2rem; }
   .feuille { margin: 1.5rem 0 1rem; padding: 1.75rem 1.1rem 1.5rem; }
+  /* technologies centrées sur plusieurs lignes : espaces plutôt que points médians, pour ne pas commencer une ligne par un point */
+  .feuille .techno { gap: 0.15rem 1.2rem; }
+  .feuille .techno li + li::before { content: none; }
   dl.competences div { grid-template-columns: 1fr; }
   td:first-child { white-space: normal; }
   table, tbody, tr, td { display: block; }
