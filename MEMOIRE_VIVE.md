@@ -22,11 +22,12 @@ tags:
 - Site à trois pages avec un menu en onglets (liens simples, sans JavaScript) : `index.html` (Portfolio, contenu existant), `projets.html` et `autre.html` (« en construction »). Style des onglets ajouté dans `css/style.css`. Rendu vérifié en local. Menu et README mis à jour ; l'ancien menu d'ancres de `index.html` est remplacé par les onglets.
 - Changement de direction artistique : le site devient général et occupe toute la largeur de l'écran (`.site`, marges proportionnelles). Cinq onglets dans une barre commune : `index.html` (Main, accueil provisoire), `portfolio.html` (l'ancien contenu, présenté comme une feuille posée sur le fond blanc : cadre fin d'encre, ombre légère via la variable `--ombre`), `projets.html`, `livres.html`, `autre.html` (en construction). Rendu vérifié sur PC et à 375 px.
 - Accueil : les quatre rubriques sont des blocs crème au trait rouille (comme l'encadré « Objectif »), en grille 4 / 2 x 2 / 1 colonne selon la largeur. Sur Projets, Livres et Autre, l'encadré « En construction » occupe toute la largeur.
-- Commité et poussé en fin de session (le contenu de la fiche « Ruche intelligente » n'a pas été corrigé avant la poussée).
+- Commité et poussé (`d0ced9f`), avec l'ancienne fiche « Ruche intelligente ».
+- Fiche « Ruche intelligente » réécrite d'après le dépôt du projet : capteurs LoRa, passerelle Python, MQTT, PostgreSQL, page web Flask, Docker ; firmware, API REST et application mobile retirés (absents du dépôt). Non commité.
 
 **Prochaine fois**
 - Activer GitHub Pages, puis vérifier que `https://marquesrobin.github.io` répond.
-- Reformuler la fiche « Ruche intelligente » ; décider du mail ; commiter les modifications.
+- Décider du mail ; commiter la fiche « Ruche intelligente » corrigée.
 - Écrire le vrai texte de l'accueil, décider du contenu des onglets Projets, Livres et Autre (et si les fiches du Portfolio migrent vers Projets).
 - Si l'ombre `--ombre` est gardée, l'ajouter à `outils/references/charte_graphique.md` (la charte reste la source des valeurs).
 

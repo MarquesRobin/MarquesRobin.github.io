@@ -47,12 +47,12 @@
         <h2>Projets</h2>
 
         <article class="projet">
-          <span class="etiquette">Systèmes embarqués et IoT</span>
+          <span class="etiquette">IoT et données</span>
           <h3>Ruche intelligente</h3>
           <p class="meta">Projet de fin d'études, UQTR, 2026</p>
-          <p>Système de télésurveillance apicole autonome. Des microcontrôleurs ESP32 et STM32 acquièrent le poids, la température, l'humidité et l'acoustique de la ruche ; les données transitent par MQTT vers une base PostgreSQL, puis sont servies par une API REST, une page web et une application mobile. Projet présenté au concours d'affiche scientifique.</p>
+          <p>Système de télésurveillance apicole : des capteurs transmettent en LoRa le poids, la température, l'humidité, la fréquence acoustique, l'état de charge de la batterie et la position GPS d'une ruche. J'ai réalisé le serveur et la page web : une passerelle Python lit les trames reçues et les publie sur un broker MQTT, un service les enregistre dans une base PostgreSQL, et une page web affiche les 300 dernières mesures en graphiques. Les services tournent sous Docker. Projet présenté au concours d'affiche scientifique.</p>
           <ul class="techno">
-            <li>ESP32</li><li>STM32</li><li>C et C++</li><li>MQTT</li><li>PostgreSQL</li><li>Python</li><li>Docker</li><li>Flutter</li>
+            <li>Python</li><li>Flask</li><li>LoRa</li><li>MQTT</li><li>PostgreSQL</li><li>Docker</li>
           </ul>
           <!-- Lien vers le dépôt GitHub à ajouter quand il sera relu et public. -->
         </article>
