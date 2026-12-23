@@ -27,6 +27,7 @@
   --gris: #6F655D;      /* sous-titres, légendes, pied de page */
   --creme: #F7F0E6;    /* fond des encadrés */
   --filet: #E2D6C6;     /* lignes de tableau, séparateurs */
+  --ombre: rgba(43, 36, 32, 0.14);   /* ombre portée de la feuille (encre, transparente) */
 }
 
 /* ------------------------------------------------------------------ base */
@@ -48,10 +49,42 @@ body {
 
 strong, b { font-weight: 600; }
 
-.page {
+/* le site : toute la largeur de l'écran, fond blanc, marges latérales proportionnelles */
+.site {
+  padding: 0 clamp(1.5rem, 5vw, 5rem) 2rem;
+}
+
+/* barre du site : nom à gauche, onglets à droite, sur toutes les pages */
+.barre {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 0.5rem 2rem;
+  padding-top: 1.75rem;
+  border-bottom: 1px solid var(--filet);
+}
+.marque {
+  font-weight: 600;
+  font-size: 1.125rem;
+  color: var(--noisette);
+  text-decoration: none;
+  padding-bottom: 0.5rem;
+}
+.marque:hover { text-decoration: underline; }
+
+/* en-tête de page générale : de l'air au-dessus */
+.site > .entete { padding-top: 3rem; }
+.site > main { padding-bottom: 1rem; }
+
+/* feuille : le contenu du portfolio se présente comme une page posée sur le fond blanc */
+.feuille {
   max-width: 46rem;
-  margin: 0 auto;
-  padding: 2.5rem 1.5rem 2rem;
+  margin: 2.5rem auto 1rem;
+  padding: 2.5rem 2rem 2rem;
+  background: #fff;
+  border: 1px solid var(--encre);
+  box-shadow: 0 0.35rem 1.4rem var(--ombre);
 }
 
 p { margin: 0 0 0.9rem; }
@@ -139,6 +172,23 @@ nav li::before { content: none; }
 nav a { text-decoration: none; font-weight: 600; font-size: 0.95rem; }
 nav a:hover { text-decoration: underline; }
 
+/* onglets : une page par onglet, la page courante soulignée en noisette */
+.onglets ul {
+  gap: 0 1.75rem;
+  margin: 0;
+}
+.onglets a {
+  display: block;
+  padding: 0.35rem 0 0.5rem;
+  margin-bottom: -1px;               /* l'onglet courant recouvre le filet de la barre */
+  border-bottom: 3px solid transparent;
+}
+.onglets a[aria-current="page"] {
+  color: var(--noisette);
+  border-bottom-color: var(--noisette);
+  text-decoration: none;
+}
+
 /* ------------------------------------------------------------------ encadré */
 .encadre {
   background: var(--creme);
@@ -158,6 +208,40 @@ nav a:hover { text-decoration: underline; }
   height: 0.9rem;
   background: url("../img/puce_niveau_1.svg") center / contain no-repeat;
 }
+
+/* rubriques de la page d'accueil : des blocs crème au trait rouille, comme l'encadré « Objectif » */
+.rubriques {
+  display: grid;
+  grid-template-columns: 1fr;                 /* téléphone : une colonne */
+  gap: 1.5rem;
+  margin: 2.5rem 0 0;
+}
+@media (min-width: 36rem) { .rubriques { grid-template-columns: repeat(2, 1fr); } }   /* 2 x 2 */
+@media (min-width: 68rem) { .rubriques { grid-template-columns: repeat(4, 1fr); } }   /* 4 en ligne */
+.rubrique {
+  display: block;
+  background: var(--creme);
+  border-left: 0.3rem solid var(--rouille);
+  padding: 1.2rem 1.3rem 1.4rem;
+  color: var(--encre);
+  text-decoration: none;
+}
+.rubrique .etiquette {
+  color: var(--rouille);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.rubrique .etiquette::before {
+  content: "";
+  width: 0.9rem;
+  height: 0.9rem;
+  background: url("../img/puce_niveau_1.svg") center / contain no-repeat;
+}
+.rubrique h2 { margin: 0 0 0.35rem; font-size: 1.25rem; }
+.rubrique p { margin: 0; color: var(--gris); }
+.rubrique:hover h2 { text-decoration: underline; }
+.rubrique:focus-visible { outline: 2px solid var(--rouille); outline-offset: 2px; }
 
 /* ------------------------------------------------------------------ listes : puces en feuilles (niveau 1 rouille, 2 contour ambre, 3 noisette) */
 ul { list-style: none; padding: 0; margin: 0 0 0.9rem; }
@@ -257,7 +341,9 @@ footer {
 
 /* ------------------------------------------------------------------ petits écrans */
 @media (max-width: 36rem) {
-  .page { padding: 1.75rem 1.1rem 1.5rem; }
+  .site { padding: 0 1.1rem 1.5rem; }
+  .site > .entete { padding-top: 2rem; }
+  .feuille { margin: 1.5rem 0 1rem; padding: 1.75rem 1.1rem 1.5rem; }
   dl.competences div { grid-template-columns: 1fr; }
   td:first-child { white-space: normal; }
   table, tbody, tr, td { display: block; }
@@ -269,8 +355,9 @@ footer {
 
 /* ------------------------------------------------------------------ impression */
 @media print {
-  nav, .saut { display: none; }
-  .page { max-width: none; padding: 0; }
+  .barre, .saut { display: none; }
+  .site { max-width: none; padding: 0; }
+  .feuille { max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; }
   a { color: var(--encre); text-decoration: none; }
   .projet, .encadre, tr { break-inside: avoid; }
 }

@@ -2,7 +2,7 @@
 title: CLAUDE.md — portfolio
 author: Robin Marques
 date: 2026-12-11
-updated: 2026-12-11
+updated: 2026-12-13
 type: instructions
 status: active
 tags:
@@ -13,36 +13,15 @@ tags:
 
 # CLAUDE.md — portfolio
 
-> Le but de ce document est de donner à Claude Code les instructions pour travailler dans le portfolio de Robin. Il contient la description du projet, les commandes pour l'aperçu local, la structure, les règles propres au site et les documents de référence.
-
 Workflow de session et conventions générales : voir `~/documents/CLAUDE.md`. Préfixe todo : `[PROJETS]`.
 
 ## Description du projet
 
 Site statique d'une page (HTML et CSS, aucun JavaScript, aucune requête externe) publié sur GitHub Pages à `https://marquesrobin.github.io` (dépôt `MarquesRobin.github.io`, dossier local `portfolio`). Il applique la charte graphique de Robin au web. Détails : `README.md`.
 
-## Lancer le projet
+## Publication
 
-```bash
-# Aperçu local
-python3 -m http.server 8000
-```
-
-Puis `http://localhost:8000`. Publication : `git push` sur `main`, GitHub Pages sert la racine (voir « Publier sur GitHub Pages » dans `README.md`).
-
-## Structure
-
-```
-portfolio/
-├── index.html
-├── css/style.css
-├── fonts/            # Lato Light et Semibold (TTF d'origine), LICENCE_Lato.txt
-├── img/              # avatar (icône), puces, séparateur
-├── .nojekyll
-├── README.md
-├── CLAUDE.md
-└── MEMOIRE_VIVE.md
-```
+`git push` sur `main` ; GitHub Pages sert la racine (voir « Publier sur GitHub Pages » dans `README.md`).
 
 ## Règles propres à ce projet
 
@@ -57,8 +36,7 @@ portfolio/
 
 ## Conventions
 
-- **Langue** : français pour toute la documentation et les commentaires
-- **Nommage** : minuscules, underscores, pas d'accents (classes CSS comprises, sans accents)
+- **Nommage** : classes CSS sans accents
 - **Typographie française** dans les textes du site : espace insécable avant `:` `;` `?` `!`, guillemets « » avec espaces insécables
 
 ## Documents de référence
