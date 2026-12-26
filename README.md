@@ -18,8 +18,9 @@ Mon portfolio : un site statique (HTML et CSS, sans JavaScript ni service extern
 Un site général de sept pages, qui occupe toute la largeur de l'écran, sur fond blanc, reliées par un menu en onglets en haut (de simples liens, sans JavaScript) :
 
 - `index.html`, onglet **Main** : accueil avec six blocs crème (même style que l'encadré « Objectif ») qui renvoient vers chaque rubrique (texte provisoire).
-- `portfolio.html`, onglet **Portfolio** : objectif, études, emplois, projets, compétences, contact. Le contenu est présenté comme une feuille posée sur le fond blanc (fond blanc et ombre légère, sans trait, classe `.feuille`).
-- `associatif.html`, `projets.html`, `livres.html`, `creations.html` (dessins, créations, sculptures), `autre.html` : pages « en construction ».
+- `portfolio.html`, onglet **Portfolio** : objectif, études, emplois, compétences, contact. Le contenu est présenté comme une feuille posée sur le fond blanc (fond blanc et ombre légère, sans trait, classe `.feuille`).
+- `projets.html` : une section par projet (schéma, description courte, lien GitHub, technologies).
+- `associatif.html`, `livres.html`, `creations.html` (dessins, créations, sculptures), `autre.html` : pages « en construction ».
 
 Le menu est recopié dans chaque page : pour ajouter un onglet, ajouter un `<li>` dans les sept fichiers (et `aria-current="page"` sur le lien de la page courante). Dans le portfolio, chaque projet est une fiche sobre (domaine, titre, contexte, description, technologies), sans cadres ni images pour l'instant. Les polices sont hébergées dans le dépôt : le site ne fait aucune requête vers un service tiers.
 
@@ -29,7 +30,7 @@ Le menu est recopié dans chaque page : pour ajouter un onglet, ajouter un `<li>
 portfolio/
 ├── index.html        # onglet Main (accueil)
 ├── portfolio.html    # onglet Portfolio (la « feuille »)
-├── projets.html      # onglet Projets (en construction)
+├── projets.html      # onglet Projets (une section par projet)
 ├── associatif.html  # onglet Associatif (en construction)
 ├── livres.html       # onglet Livres (en construction)
 ├── creations.html    # onglet Créations : dessins, sculptures… (en construction)
@@ -52,7 +53,7 @@ python3 -m http.server 8000
 
 Puis aller sur `http://localhost:8000`.
 
-**Ajouter un projet** : copier le bloc `<article class="projet">` en commentaire dans `index.html` (section « Projets »), remplacer les textes, ajouter un lien vers le dépôt seulement s'il est public.
+**Ajouter un projet** : copier un bloc `<section class="fiche">` dans `projets.html`, remplacer les textes et l'image (`img/projet_*.svg`), ajouter un lien vers le dépôt seulement s'il est public et relu.
 
 ## Publier sur GitHub Pages
 

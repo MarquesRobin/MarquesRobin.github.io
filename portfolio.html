@@ -105,7 +105,7 @@
               <td>2025 – 2026</td>
               <td><strong>Assistant de recherche en biologie végétale</strong><small>Université du Québec à Trois-Rivières (UQTR)</small>
                 <ul>
-                <li>Conception d'un panneau de LED à boucle de rétroaction (voir <a href="#projets">Projets</a>)</li>
+                <li>Conception d'un panneau de LED à boucle de rétroaction (voir <a href="projets.html">Projets</a>)</li>
                 <li>Conception d'un banc de mesure avec un fluorimètre</li>
                 <li>Firmware ESP32 en C++, acquisition 16 bits, enregistrement CSV sur carte SD</li>
                 </ul></td>
@@ -156,54 +156,6 @@
             </tr>
           </tbody>
         </table>
-      </section>
-
-      <!-- ============================================================ PROJETS -->
-      <section id="projets">
-        <h2>Projets</h2>
-
-        <article class="projet">
-          <span class="etiquette">IoT et données</span>
-          <h3>Ruche intelligente</h3>
-          <p class="meta">Projet de fin d'études, UQTR, 2026</p>
-          <p>Système de télésurveillance apicole : des capteurs transmettent en LoRa le poids, la température, l'humidité, la fréquence acoustique, l'état de charge de la batterie et la position GPS d'une ruche. J'ai réalisé le serveur et la page web : une passerelle Python lit les trames reçues et les publie sur un broker MQTT, un service les enregistre dans une base PostgreSQL, et une page web affiche les 300 dernières mesures en graphiques. Les services tournent sous Docker. Projet présenté au concours d'affiche scientifique.</p>
-          <p><a href="https://github.com/MarquesRobin/ruche_intelligente">Voir le dépôt sur GitHub</a></p>
-          <ul class="techno">
-            <li>Python</li><li>Flask</li><li>LoRa</li><li>MQTT</li><li>PostgreSQL</li><li>Docker</li>
-          </ul>
-        </article>
-
-        <article class="projet">
-          <span class="etiquette">Instrumentation</span>
-          <h3>Panneau LED à boucle de rétroaction</h3>
-          <p class="meta">Assistant de recherche en biologie végétale, UQTR, 2025 – 2026</p>
-          <p>Mesure en temps réel de la fluorescence chlorophyllienne d'une plante pour piloter l'intensité d'un panneau LED horticole selon son efficacité photosynthétique (rendement quantique du photosystème II). Le firmware tourne sur ESP32, avec une boucle principale non bloquante, un convertisseur 16 bits, un écran OLED et un enregistrement CSV sur carte SD.</p>
-          <p><a href="https://github.com/MarquesRobin/panneau_led_plante">Voir le dépôt sur GitHub</a></p>
-          <ul class="techno">
-            <li>ESP32</li><li>C++ et PlatformIO</li><li>I2C et SPI</li><li>ADC 16 bits</li><li>Amplification 0 – 10 V</li>
-          </ul>
-        </article>
-
-        <article class="projet">
-          <span class="etiquette">Données et géomatique</span>
-          <h3>Outil de bilan carbone du sol</h3>
-          <p class="meta">Hackathon en équipe de six, 2026</p>
-          <p>Outil Python qui calcule le bilan carbone du sol d'une commune à partir de l'occupation du sol (OCS&nbsp;GE) et des stocks de référence ALDO, pour appuyer le diagnostic du PCAET du Sicoval (commande de l'AUAT). Il compare deux états du territoire et présente le bilan en tableaux et en graphiques.</p>
-          <p><a href="https://github.com/MarquesRobin/hackathon">Voir le dépôt sur GitHub</a></p>
-          <ul class="techno">
-            <li>Python</li><li>QGIS</li><li>OCS GE</li><li>ALDO</li>
-          </ul>
-        </article>
-
-        <!-- Modèle pour un nouveau projet : copier ce bloc, remplacer les textes, et ajouter un <p><a href="…">Voir le dépôt</a></p> si le dépôt est public.
-        <article class="projet">
-          <span class="etiquette">Domaine</span>
-          <h3>Titre du projet</h3>
-          <p class="meta">Contexte, année</p>
-          <p>Le problème de départ, la solution et ce que j'ai fait, en 3 ou 4 phrases.</p>
-          <ul class="techno"><li>Technologie</li><li>Technologie</li></ul>
-        </article>
-        -->
       </section>
 
       <!-- ============================================================ COMPÉTENCES -->
