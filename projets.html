@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Projets — Robin Marques</title>
-  <meta name="description" content="Projets de Robin Marques : page en construction.">
+  <meta name="description" content="Projets de Robin Marques : ruche intelligente, panneau LED à boucle de rétroaction, bilan carbone du sol.">
   <meta name="theme-color" content="#7A4B2A">
   <link rel="icon" href="img/avatar.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
@@ -32,14 +32,46 @@
       <span class="etiquette">Projets</span>
       <div class="titre">
         <h1>Projets</h1>
+        <p class="sous-titre">Systèmes embarqués, données et géomatique</p>
       </div>
     </header>
 
     <main id="contenu">
-      <div class="encadre">
-        <span class="etiquette">En construction</span>
-        <p>Cette page n'est pas encore prête. En attendant, les projets déjà présentables sont sur la page <a href="portfolio.html#projets">Portfolio</a>.</p>
-      </div>
+      <section class="fiche" id="ruche">
+        <img src="img/projet_ruche.svg" alt="Schéma : capteurs, passerelle Python, broker MQTT, base PostgreSQL et page web" width="640" height="300">
+        <div class="fiche-texte">
+          <span class="etiquette">IoT et données</span>
+          <h2>Ruche intelligente</h2>
+          <p class="meta">Projet de fin d'études, UQTR, 2026</p>
+          <p>Télésurveillance d'une ruche : des capteurs transmettent en LoRa le poids, la température, l'humidité, le son, la batterie et la position. J'ai réalisé le serveur et la page web qui affiche les mesures en graphiques.</p>
+          <p><a href="https://github.com/MarquesRobin/ruche_intelligente">Voir le dépôt sur GitHub</a></p>
+          <ul class="techno"><li>Python</li><li>Flask</li><li>LoRa</li><li>MQTT</li><li>PostgreSQL</li><li>Docker</li></ul>
+        </div>
+      </section>
+
+      <section class="fiche" id="led">
+        <img src="img/projet_led.svg" alt="Schéma : plante, mesure de fluorescence, ESP32 et panneau LED en boucle de rétroaction" width="640" height="300">
+        <div class="fiche-texte">
+          <span class="etiquette">Instrumentation</span>
+          <h2>Panneau LED à boucle de rétroaction</h2>
+          <p class="meta">Assistant de recherche en biologie végétale, UQTR, 2025 – 2026</p>
+          <p>Un panneau LED horticole dont l'intensité s'ajuste à l'efficacité photosynthétique de la plante, mesurée en temps réel par sa fluorescence. Le firmware tourne sur ESP32 et enregistre les mesures sur carte SD.</p>
+          <p><a href="https://github.com/MarquesRobin/panneau_led_plante">Voir le dépôt sur GitHub</a></p>
+          <ul class="techno"><li>ESP32</li><li>C++ et PlatformIO</li><li>I2C et SPI</li><li>ADC 16 bits</li></ul>
+        </div>
+      </section>
+
+      <section class="fiche" id="carbone">
+        <img src="img/projet_carbone.svg" alt="Schéma : occupation du sol et stocks de référence, script Python, bilan carbone" width="640" height="300">
+        <div class="fiche-texte">
+          <span class="etiquette">Données et géomatique</span>
+          <h2>Outil de bilan carbone du sol</h2>
+          <p class="meta">Hackathon en équipe de six, 2026</p>
+          <p>Un outil Python qui calcule le bilan carbone du sol d'une commune à partir de l'occupation du sol et des stocks de référence, et compare deux états du territoire. Il appuie le diagnostic du PCAET du Sicoval.</p>
+          <p><a href="https://github.com/MarquesRobin/hackathon">Voir le dépôt sur GitHub</a></p>
+          <ul class="techno"><li>Python</li><li>QGIS</li><li>OCS GE</li><li>ALDO</li></ul>
+        </div>
+      </section>
     </main>
 
     <img class="separateur" src="img/separateur.svg" alt="" width="400" height="20">

@@ -353,6 +353,24 @@ footer {
   font-size: 0.85rem;
 }
 
+/* ------------------------------------------------------------------ page Projets : une section par projet, image à gauche et texte à droite */
+.fiche {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem 2.5rem;
+  align-items: center;
+  padding: 2rem 0;
+  border-top: 1px solid var(--filet);
+}
+.fiche:first-of-type { border-top: 0; }
+.fiche img { width: 100%; height: auto; display: block; }
+.fiche h2 { margin-top: 0.3rem; }
+.fiche .meta { color: var(--gris); font-size: 0.9rem; margin: 0 0 0.6rem; }
+@media (min-width: 52rem) {
+  .fiche { grid-template-columns: 5fr 6fr; }
+  .fiche:nth-of-type(even) img { order: 2; }
+}
+
 /* ------------------------------------------------------------------ petits écrans */
 @media (max-width: 36rem) {
   .site { padding: 0 1.1rem 1.5rem; }

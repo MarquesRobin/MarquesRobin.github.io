@@ -21,7 +21,8 @@ tags:
 - `portfolio.html` : le tableau « Parcours » est remplacé par trois sections tirées du CV : Études (Mastère SILAT, ingénieur UQTR, DUT), Emplois (CD66, assistant de recherche, AGE, tableau des autres expériences), Projets (trois fiches + tableau des concours). Compétences et Contact inchangés.
 - Détails ajoutés hors CV, sans donnée sensible : fonctionnement de l'alternance (cours à Montpellier, mission au Département), mission GeoNature décrite en termes généraux.
 - Nouvel onglet `associatif.html` (en construction) dans les sept pages ; accueil à six blocs (grille 3 + 3).
-- Non commité.
+- Commité et poussé (`5f90fc7`). Onglet renommé « Associatif » (`associatif.html`). Emplois en tableau, 3 puces chacun (sauf Zone Campus : 2, info manquante).
+- V1 de `projets.html` : une section par projet (image, description courte, lien GitHub). Images = schémas SVG faits maison (`img/projet_*.svg`), faute de captures ; à remplacer par de vraies photos ou captures.
 
 **Prochaine fois**
 - Relire les textes Études et Emplois avec Robin (formulations de l'alternance).
