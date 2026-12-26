@@ -15,13 +15,13 @@ Mon portfolio : un site statique (HTML et CSS, sans JavaScript ni service extern
 
 ## Présentation
 
-Un site général de six pages, qui occupe toute la largeur de l'écran, sur fond blanc, reliées par un menu en onglets en haut (de simples liens, sans JavaScript) :
+Un site général de sept pages, qui occupe toute la largeur de l'écran, sur fond blanc, reliées par un menu en onglets en haut (de simples liens, sans JavaScript) :
 
-- `index.html`, onglet **Main** : accueil avec cinq blocs crème (même style que l'encadré « Objectif ») qui renvoient vers chaque rubrique (texte provisoire).
-- `portfolio.html`, onglet **Portfolio** : objectif, projets, parcours, compétences, contact. Le contenu est présenté comme une feuille posée sur le fond blanc (fond blanc et ombre légère, sans trait, classe `.feuille`).
-- `projets.html`, `livres.html`, `creations.html` (dessins, créations, sculptures), `autre.html` : pages « en construction ».
+- `index.html`, onglet **Main** : accueil avec six blocs crème (même style que l'encadré « Objectif ») qui renvoient vers chaque rubrique (texte provisoire).
+- `portfolio.html`, onglet **Portfolio** : objectif, études, emplois, projets, compétences, contact. Le contenu est présenté comme une feuille posée sur le fond blanc (fond blanc et ombre légère, sans trait, classe `.feuille`).
+- `associatif.html`, `projets.html`, `livres.html`, `creations.html` (dessins, créations, sculptures), `autre.html` : pages « en construction ».
 
-Le menu est recopié dans chaque page : pour ajouter un onglet, ajouter un `<li>` dans les six fichiers (et `aria-current="page"` sur le lien de la page courante). Dans le portfolio, chaque projet est une fiche sobre (domaine, titre, contexte, description, technologies), sans cadres ni images pour l'instant. Les polices sont hébergées dans le dépôt : le site ne fait aucune requête vers un service tiers.
+Le menu est recopié dans chaque page : pour ajouter un onglet, ajouter un `<li>` dans les sept fichiers (et `aria-current="page"` sur le lien de la page courante). Dans le portfolio, chaque projet est une fiche sobre (domaine, titre, contexte, description, technologies), sans cadres ni images pour l'instant. Les polices sont hébergées dans le dépôt : le site ne fait aucune requête vers un service tiers.
 
 ## Structure du projet
 
@@ -30,6 +30,7 @@ portfolio/
 ├── index.html        # onglet Main (accueil)
 ├── portfolio.html    # onglet Portfolio (la « feuille »)
 ├── projets.html      # onglet Projets (en construction)
+├── associatif.html  # onglet Associatif (en construction)
 ├── livres.html       # onglet Livres (en construction)
 ├── creations.html    # onglet Créations : dessins, sculptures… (en construction)
 ├── autre.html        # onglet Autre (en construction)

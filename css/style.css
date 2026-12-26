@@ -224,16 +224,13 @@ nav a:hover { text-decoration: underline; }
   gap: 1.5rem;
   margin: 2.5rem 0 0;
 }
-/* cinq blocs : 2 colonnes avec le dernier sur toute la largeur, puis 3 + 2 sur grand écran (grille à 6 colonnes), sans case vide */
+/* six blocs : 2 colonnes, puis 3 + 3 sur grand écran (grille à 6 colonnes) ; si le nombre de blocs change, revoir ces règles pour éviter une case vide */
 @media (min-width: 36rem) {
   .rubriques { grid-template-columns: repeat(2, 1fr); }
-  .rubrique:last-child:nth-child(odd) { grid-column: 1 / -1; }
 }
 @media (min-width: 68rem) {
   .rubriques { grid-template-columns: repeat(6, 1fr); }
   .rubrique { grid-column: span 2; }
-  .rubrique:nth-child(n+4),
-  .rubrique:last-child:nth-child(odd) { grid-column: span 3; }
 }
 .rubrique {
   display: block;
@@ -360,7 +357,7 @@ footer {
 @media (max-width: 36rem) {
   .site { padding: 0 1.1rem 1.5rem; }
   .site > .entete { padding-top: 2rem; }
-  .onglets ul { gap: 0 1.1rem; }   /* les six onglets tiennent sur une ligne à 412 px */
+  .onglets ul { gap: 0 1.1rem; }   /* les sept onglets passent à la ligne si besoin */
   .feuille { margin: 1.5rem 0 1rem; padding: 1.75rem 1.1rem 1.5rem; }
   /* technologies centrées sur plusieurs lignes : espaces plutôt que points médians, pour ne pas commencer une ligne par un point */
   .feuille .techno { gap: 0.15rem 1.2rem; }

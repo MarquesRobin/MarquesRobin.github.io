@@ -15,25 +15,39 @@ tags:
 
 > Le but de ce document est de retrouver rapidement le contexte de travail d'une session à l'autre. Il contient une entrée par session, la plus récente en haut, avec ce qui a été réalisé et ce qui reste à faire la prochaine fois.
 
-## Session du 2026-12-23 (suite, depuis le dépôt) — site à onglets
+## Session du 2026-12-26 — études, emplois, projets, onglet Associatif
 
 **Réalisé**
-- Le dépôt est public et le commit `1c0748a` est poussé, mais GitHub Pages n'est pas activé (l'API répond 404, l'adresse aussi) : à faire par Robin dans Settings, Pages, branche `main`, racine.
-- Site à trois pages avec un menu en onglets (liens simples, sans JavaScript) : `index.html` (Portfolio, contenu existant), `projets.html` et `autre.html` (« en construction »). Style des onglets ajouté dans `css/style.css`. Rendu vérifié en local. Menu et README mis à jour ; l'ancien menu d'ancres de `index.html` est remplacé par les onglets.
-- Changement de direction artistique : le site devient général et occupe toute la largeur de l'écran (`.site`, marges proportionnelles). Cinq onglets dans une barre commune : `index.html` (Main, accueil provisoire), `portfolio.html` (l'ancien contenu, présenté comme une feuille posée sur le fond blanc : ombre légère via la variable `--ombre`, le trait noir a ensuite été retiré), `projets.html`, `livres.html`, `autre.html` (en construction). Rendu vérifié sur PC et à 375 px.
-- Accueil : les quatre rubriques sont des blocs crème au trait rouille (comme l'encadré « Objectif »), en grille 4 / 2 x 2 / 1 colonne selon la largeur. Sur Projets, Livres et Autre, l'encadré « En construction » occupe toute la largeur.
-- Commité et poussé (`d0ced9f`), avec l'ancienne fiche « Ruche intelligente ».
-- Fiche « Ruche intelligente » réécrite d'après le dépôt du projet : capteurs LoRa, passerelle Python, MQTT, PostgreSQL, page web Flask, Docker ; firmware, API REST et application mobile retirés (absents du dépôt). Non commité.
-
-- Réglages du portfolio à la demande de Robin : texte de la feuille à 16 px (au lieu de 17), paragraphes justifiés avec césure (exception à l'ancienne règle « jamais justifié », notée dans `CLAUDE.md`), technologies centrées (sans points médians sur téléphone). Vérifié à 1280 px et 412 px (Pixel 7). Non commité.
-
-- Nouvel onglet **Créations** (`creations.html`, pour dessins, créations, sculptures), en construction, ajouté au menu des six pages et à l'accueil (5 blocs : 3 + 2 sur grand écran, 2 colonnes avec le dernier pleine largeur, 1 colonne sur téléphone). Les six onglets tiennent sur une ligne à 412 px. Non commité.
+- `portfolio.html` : le tableau « Parcours » est remplacé par trois sections tirées du CV : Études (Mastère SILAT, ingénieur UQTR, DUT), Emplois (CD66, assistant de recherche, AGE, tableau des autres expériences), Projets (trois fiches + tableau des concours). Compétences et Contact inchangés.
+- Détails ajoutés hors CV, sans donnée sensible : fonctionnement de l'alternance (cours à Montpellier, mission au Département), mission GeoNature décrite en termes généraux.
+- Nouvel onglet `associatif.html` (en construction) dans les sept pages ; accueil à six blocs (grille 3 + 3).
+- Non commité.
 
 **Prochaine fois**
-- Activer GitHub Pages, puis vérifier que `https://marquesrobin.github.io` répond.
-- Décider du mail ; commiter la fiche « Ruche intelligente » corrigée.
-- Écrire le vrai texte de l'accueil, décider du contenu des onglets Projets, Livres et Autre (et si les fiches du Portfolio migrent vers Projets).
-- Si l'ombre `--ombre` est gardée, l'ajouter à `outils/references/charte_graphique.md` (la charte reste la source des valeurs).
+- Relire les textes Études et Emplois avec Robin (formulations de l'alternance).
+- Remplir `associatif.html` (contenu à fournir : quelles associations ?).
+- Décider si l'onglet Projets (vide) reprend les fiches du Portfolio.
+
+---
+
+## Session du 2026-12-23 (suite, depuis le dépôt) — site à onglets, en ligne
+
+**Réalisé**
+- GitHub Pages activé par Robin : `https://marquesrobin.github.io` répond (200). Un cache de téléphone gardait l'ancien CSS (traits noirs) ; vider le cache a réglé le problème.
+- Direction artistique changée : site général sur toute la largeur de l'écran (`.site`, marges proportionnelles), barre commune avec six onglets (liens simples, sans JavaScript). Rendu vérifié sur PC, à 412 px (Pixel 7) et 375 px.
+  - `index.html` (Main) : accueil provisoire, cinq blocs crème au trait rouille (3 + 2 sur grand écran, 2 colonnes, 1 colonne sur téléphone).
+  - `portfolio.html` : l'ancien contenu, présenté comme une feuille posée sur le fond blanc (ombre légère, variable `--ombre`, sans trait noir), texte à 16 px, paragraphes justifiés avec césure (exception à la règle « jamais justifié », notée dans `CLAUDE.md`), technologies centrées.
+  - `projets.html`, `livres.html`, `creations.html` (dessins, créations, sculptures), `autre.html` : « en construction », encadré pleine largeur.
+- Fiche « Ruche intelligente » réécrite d'après le dépôt du projet : capteurs LoRa, passerelle Python, MQTT, PostgreSQL, page web Flask, Docker. Firmware ESP32/STM32, API REST et application mobile retirés (absents du dépôt).
+- Commits poussés sur `main` : `d0ced9f`, `38b791e`, `aeb2b36`, `658d297`. Cette entrée de mémoire vive n'est pas commitée.
+
+**Prochaine fois**
+- Décider si le mail est publié dans Contact (conseil : non, LinkedIn suffit).
+- Écrire le vrai texte de l'accueil et remplir Projets, Livres, Créations et Autre ; décider si les fiches du Portfolio migrent vers Projets.
+- Vérifier la justification du texte sur le vrai téléphone (trous possibles) ; au besoin, ne justifier qu'au-delà de 36 rem.
+- Ajouter l'ombre `--ombre` à `outils/references/charte_graphique.md` si elle est gardée (la charte reste la source des valeurs).
+- Ne lier aucun dépôt de projet tant qu'il n'est pas confirmé propre (l'historique de `ruche_intelligente` contient une IP et un mot de passe de test).
+- Plus tard : captures ou schémas sur les fiches, alléger les polices (1,3 Mo en TTF) après vérification de la licence OFL.
 
 ---
 
